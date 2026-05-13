@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>decktop | Digital Platforms That Scale</title>
+    <meta name="description" content="We build high-performance digital platforms for the next generation of startups.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">decktop<span>.</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="btn-primary">Get Started</a>
+        </div>
+        <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero centered" id="home">
+            <div class="hero-content">
+                <div class="badge">Innovation at Scale</div>
+                <h1>Engineering the Future of <br><span class="text-blue">Digital Experiences</span></h1>
+                <p class="hero-description">We are a premier digital agency specialized in building high-performance, scalable platforms for visionary startups. Our approach combines rigorous engineering logic with world-class design aesthetics to deliver products that don't just work—they inspire.</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn-primary-large">Start Your Project</a>
+                    <a href="#contact" class="btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about" id="about">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2 class="reveal-text">Led by Logic.<br><span class="text-blue">Driven by Design.</span></h2>
+                    <p class="about-description">At decktop, we believe that great products are born at the intersection of technical precision and creative intuition. Our philosophy is rooted in the "Logic-First" approach: we architect the foundation for scale, security, and speed before we layer on the visual brilliance. This ensures your platform isn't just a beautiful facade, but a robust engine built for the long haul.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">99.9%</span>
+                            <span class="stat-label">Uptime Focus</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">24/7</span>
+                            <span class="stat-label">Scale Ready</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="logic-visual">
+                        <!-- Abstract logic grid for 'filled' look -->
+                        <div class="grid-box"></div>
+                        <div class="grid-box active"></div>
+                        <div class="grid-box"></div>
+                        <div class="grid-box"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="section-header">
+                <div class="badge">Capabilities</div>
+                <h2>End-to-End Solutions</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card floating-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8" />
+                            <path d="M12 17v4" />
+                        </svg>
+                    </div>
+                    <h3>UI/UX Architecture</h3>
+                    <p>We design data-driven interfaces that solve complex user problems with minimalist elegance.</p>
+                </div>
+                <div class="service-card floating-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+                            <path d="M16 18l6-6-6-6" />
+                            <path d="M8 6l-6 6 6 6" />
+                            <path d="M12 4.5l-4 15" />
+                        </svg>
+                    </div>
+                    <h3>Full-Stack Systems</h3>
+                    <p>Modern web applications built with scalable backends and blazing-fast frontend performance.</p>
+                </div>
+                <div class="service-card floating-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 2a7 7 0 1 0 10 10" />
+                        </svg>
+                    </div>
+                    <h3>Digital Branding</h3>
+                    <p>Strategic visual identities that establish trust and authority for your digital product.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2>Let's Build Something <span class="text-blue">Epic.</span></h2>
+                    <p>Transform your vision into a world-class digital reality. Our experts are ready to scale your next big idea.</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="form-container">
+                        <form class="contact-form" id="inquiryForm">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" id="userName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Work Email</label>
+                                <input type="email" id="userEmail" placeholder="john@company.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Project Details</label>
+                                <textarea id="userMessage" placeholder="Describe your goals, timeline, and scope..." rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary-large" id="submitBtn">Submit Inquiry</button>
+                        </form>
+                        <div class="success-message" id="successMsg">
+                            <div class="success-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                            </div>
+                            <h3>Inquiry Received!</h3>
+                            <p>Thank you, <span id="displayUserName"></span>. Our strategy team will reach out within 24 hours.</p>
+                            <button class="btn-secondary" onclick="resetForm()">Send Another</button>
+                        </div>
+                    </div>
+                    <div class="contact-info-cards">
+                        <div class="info-card">
+                            <span>Email Us</span>
+                            <p><a href="mailto:hello@decktop.agency" style="text-decoration: none; color: inherit;">hello@decktop.agency</a></p>
+                        </div>
+                        <div class="info-card">
+                            <span>Visit Us</span>
+                            <p>Global Remote / HQ in Hyderabad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process (7 Steps) -->
+        <section class="process" id="process">
+            <div class="section-header">
+                <div class="badge">Workflow</div>
+                <h2>Our 7-Step Journey</h2>
+            </div>
+            <div class="process-timeline-horizontal">
+                <div class="process-step">
+                    <span class="step-num">01</span>
+                    <div class="step-content">
+                        <h4>Discovery</h4>
+                        <p>Immersive research into your business goals, target audience, and market landscape.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">02</span>
+                    <div class="step-content">
+                        <h4>Strategy</h4>
+                        <p>Defining the technical architecture and creative roadmap for sustainable growth.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">03</span>
+                    <div class="step-content">
+                        <h4>UX/UI Design</h4>
+                        <p>Crafting high-fidelity wireframes and visual systems with an Antigravity aesthetic.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">04</span>
+                    <div class="step-content">
+                        <h4>Prototyping</h4>
+                        <p>Building interactive models to test flows and gather early user feedback.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">05</span>
+                    <div class="step-content">
+                        <h4>Engineering</h4>
+                        <p>Turning designs into clean, production-ready code with maximum performance.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">06</span>
+                    <div class="step-content">
+                        <h4>QA & Testing</h4>
+                        <p>Rigorous multi-device testing to ensure 99.9% reliability and bug-free logic.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <span class="step-num">07</span>
+                    <div class="step-content">
+                        <h4>Launch</h4>
+                        <p>Strategic deployment and post-launch support for continued platform scaling.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-nav" style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                    <a href="#services" style="text-decoration: none; color: var(--slate-gray); font-weight: 600;">Services</a>
+                    <a href="#about" style="text-decoration: none; color: var(--slate-gray); font-weight: 600;">About</a>
+                    <a href="#contact" style="text-decoration: none; color: var(--slate-gray); font-weight: 600;">Contact</a>
+                    <a href="#contact" style="text-decoration: none; color: var(--primary-blue); font-weight: 700;">Get Started</a>
+                </div>
+                <div class="footer-bottom">
+                    <div class="logo">decktop<span>.</span></div>
+                    <p>&copy; 2026 decktop Digital. Built with precision.</p>
+                    <div class="social-links">
+                        <a href="#">LN</a> <a href="#">TW</a> <a href="#">IG</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <div class="founder-card-wrapper">
+        <div class="founder-card">
+            <div class="founder-info">
+                <span class="role">Founder & CEO</span>
+                <span class="name">Jayakrishna Gude</span>
+            </div>
+            <div class="founder-status">
+                <span class="pulse"></span> Online
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
